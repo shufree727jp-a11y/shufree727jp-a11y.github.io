@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:40:29+08:00",
+  "updatedAt": "2026-12-12T14:40:30+08:00",
   "market": "TW",
   "currency": "TWD",
   "summary": {
@@ -18,7 +18,7 @@
       "shares": 1025,
       "avgCost": 955.54,
       "lastPrice": 2010,
-      "priceSource": "TWSE當盤",
+      "priceSource": "沿用前值",
       "lastPriceAt": "2026-12-11 14:30:00",
       "marketValue": 2060250,
       "unrealizedPnl": 1080824,

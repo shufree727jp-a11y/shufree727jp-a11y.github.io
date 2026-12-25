@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-24T14:40:35+08:00",
+  "updatedAt": "2026-12-25T14:40:28+08:00",
   "market": "TW",
   "currency": "TWD",
   "summary": {
     "totalCost": 979428.5,
-    "marketValue": 2116625,
-    "unrealizedPnl": 1137199,
+    "marketValue": 2173000,
+    "unrealizedPnl": 1193574,
     "realizedPnl": 247738,
     "dividendCash": 17500,
-    "totalPnl": 1402437,
-    "totalPnlPct": 1.4319
+    "totalPnl": 1458812,
+    "totalPnlPct": 1.4895
   },
   "positions": [
     {
@@ -17,16 +17,16 @@
       "name": "台積電",
       "shares": 1025,
       "avgCost": 955.54,
-      "lastPrice": 2065,
-      "priceSource": "沿用前值",
-      "lastPriceAt": "2026-12-23 14:30:00",
-      "marketValue": 2116625,
-      "unrealizedPnl": 1137199,
+      "lastPrice": 2120,
+      "priceSource": "TWSE當盤",
+      "lastPriceAt": "2026-12-24 14:30:00",
+      "marketValue": 2173000,
+      "unrealizedPnl": 1193574,
       "realizedPnl": 0,
       "dividendCash": 0,
       "dividendStockShares": 25,
-      "totalPnl": 1137199,
-      "totalPnlPct": 1.1611
+      "totalPnl": 1193574,
+      "totalPnlPct": 1.2186
     },
     {
       "symbol": "0050",
@@ -49,9 +49,9 @@
       "name": "元大高股息",
       "shares": 0,
       "avgCost": 0,
-      "lastPrice": 44.32,
-      "priceSource": "沿用前值",
-      "lastPriceAt": "2026-12-23 14:30:00",
+      "lastPrice": 44.76,
+      "priceSource": "TWSE當盤",
+      "lastPriceAt": "2026-12-24 14:30:00",
       "marketValue": 0,
       "unrealizedPnl": 0,
       "realizedPnl": 0,
